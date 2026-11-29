@@ -29,7 +29,7 @@
     "react-i18next": "^18.0.3",
     "react-router": "^8.5.2",
     "recharts": "^3.11.0",
-    "tailwind-merge": "^3.7.0",
+    "tailwind-merge": "^3.7.1",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
