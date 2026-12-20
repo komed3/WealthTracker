@@ -23,7 +23,7 @@
     "i18next-browser-languagedetector": "^8.3.1",
     "i18next-http-backend": "^4.1.2",
     "lucide-react": "^1.72.0",
-    "motion": "^15.0.2",
+    "motion": "^15.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-i18next": "^18.0.3",
